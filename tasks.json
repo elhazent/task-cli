@@ -1,0 +1,11 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "description": "Belajar Golang",
+      "status": "todo",
+      "createdAt": "2025-12-23T13:13:05.1333654+07:00",
+      "updatedAt": "2025-12-23T13:13:05.1333654+07:00"
+    }
+  ]
+}
